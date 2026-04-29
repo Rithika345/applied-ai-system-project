@@ -1,0 +1,21 @@
+title,artist,genre,mood,energy,valence,tempo_bpm,danceability
+Blinding Lights,The Weeknd,pop,energetic,0.73,0.61,171,0.51
+As It Was,Harry Styles,pop,happy,0.62,0.68,174,0.52
+Flowers,Miley Cyrus,pop,happy,0.76,0.95,117,0.68
+Anti-Hero,Taylor Swift,pop,melancholic,0.59,0.56,97,0.64
+Levitating,Dua Lipa,pop,happy,0.82,0.92,103,0.70
+Bohemian Rhapsody,Queen,rock,energetic,0.60,0.44,72,0.40
+Smells Like Teen Spirit,Nirvana,rock,angry,0.91,0.44,117,0.50
+Don't Stop Believin,Journey,rock,uplifting,0.84,0.73,119,0.52
+Thunderstruck,AC/DC,rock,energetic,0.95,0.51,133,0.45
+Hotel California,Eagles,rock,melancholic,0.40,0.29,75,0.38
+Lo-Fi Study Session,Chillhop Essentials,lofi,chill,0.25,0.48,85,0.42
+Rainy Day Lofi,Lo-Fi Boy,lofi,chill,0.20,0.45,78,0.38
+Midnight Lofi,Sleepy Beats,lofi,melancholic,0.18,0.35,72,0.35
+Calm Waves,Ambient Studio,lofi,chill,0.22,0.52,80,0.40
+HUMBLE.,Kendrick Lamar,hip-hop,angry,0.89,0.42,150,0.90
+God's Plan,Drake,hip-hop,uplifting,0.65,0.73,77,0.76
+Sicko Mode,Travis Scott,hip-hop,energetic,0.95,0.45,155,0.84
+Shape of You,Ed Sheeran,pop,happy,0.82,0.93,96,0.83
+Thinking Out Loud,Ed Sheeran,pop,romantic,0.43,0.73,79,0.59
+Nights,Frank Ocean,r&b,melancholic,0.51,0.38,109,0.60
