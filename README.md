@@ -3,7 +3,14 @@
 > **Final Applied AI System** | Extended from Module 3: Music Recommender Simulation
 
 🎬 **[Demo Walkthrough — Loom Video](YOUR_LOOM_LINK_HERE)**
+### Main recommender output (3 profiles + AI vibe summaries)
+![Main output] screenshots attached
 
+### Evaluation harness (6 tests)
+![Evaluator](assets/screenshot2.png)
+
+### Unit tests
+![Tests](assets/screenshot3.png)
 ---
 
 ## Base Project
